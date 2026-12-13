@@ -1,0 +1,56 @@
+model,split,vertical,P,T,C,F1
+FINAL (04 G8 hybrid),OOF,Goods,1913.0,1921.0,1797.0,0.9374
+FINAL (04 G8 hybrid),OOF,Transport,2931.0,2955.0,2785.0,0.94631
+FINAL (04 G8 hybrid),OOF,Realty,1368.0,1339.0,1210.0,0.89398
+FINAL (04 G8 hybrid),OOF,Services,580.0,559.0,434.0,0.76207
+FINAL (04 G8 hybrid),OOF,macro,6792.0,6774.0,6226.0,0.88494
+G6 LR5,OOF,Goods,1937.0,1921.0,1791.0,0.92846
+G6 LR5,OOF,Transport,2956.0,2955.0,2764.0,0.93521
+G6 LR5,OOF,Realty,1368.0,1339.0,1210.0,0.89398
+G6 LR5,OOF,Services,580.0,559.0,434.0,0.76207
+G6 LR5,OOF,macro,6841.0,6774.0,6199.0,0.87993
+G8 stable,OOF,Goods,1913.0,1921.0,1797.0,0.9374
+G8 stable,OOF,Transport,2931.0,2955.0,2785.0,0.94631
+G8 stable,OOF,Realty,1356.0,1339.0,1223.0,0.90761
+G8 stable,OOF,Services,580.0,559.0,434.0,0.76207
+G8 stable,OOF,macro,6780.0,6774.0,6239.0,0.88835
+G7 TRX,OOF,Goods,1937.0,1921.0,1791.0,0.92846
+G7 TRX,OOF,Transport,2915.0,2955.0,2766.0,0.94242
+G7 TRX,OOF,Realty,1356.0,1339.0,1223.0,0.90761
+G7 TRX,OOF,Services,580.0,559.0,434.0,0.76207
+G7 TRX,OOF,macro,6788.0,6774.0,6214.0,0.88514
+FINAL (04 G8 hybrid),val,Goods,316.0,315.0,303.0,0.96038
+FINAL (04 G8 hybrid),val,Transport,747.0,745.0,715.0,0.95845
+FINAL (04 G8 hybrid),val,Realty,159.0,157.0,144.0,0.91139
+FINAL (04 G8 hybrid),val,Services,46.0,47.0,39.0,0.83871
+FINAL (04 G8 hybrid),val,macro,1268.0,1264.0,1201.0,0.91723
+G6 LR5,val,Goods,324.0,315.0,304.0,0.95149
+G6 LR5,val,Transport,743.0,745.0,697.0,0.93683
+G6 LR5,val,Realty,159.0,157.0,144.0,0.91139
+G6 LR5,val,Services,46.0,47.0,39.0,0.83871
+G6 LR5,val,macro,1272.0,1264.0,1184.0,0.9096
+G8 stable,val,Goods,316.0,315.0,303.0,0.96038
+G8 stable,val,Transport,747.0,745.0,715.0,0.95845
+G8 stable,val,Realty,162.0,157.0,146.0,0.91536
+G8 stable,val,Services,46.0,47.0,39.0,0.83871
+G8 stable,val,macro,1271.0,1264.0,1203.0,0.91822
+G7 TRX,val,Goods,324.0,315.0,304.0,0.95149
+G7 TRX,val,Transport,736.0,745.0,706.0,0.95341
+G7 TRX,val,Realty,162.0,157.0,146.0,0.91536
+G7 TRX,val,Services,46.0,47.0,39.0,0.83871
+G7 TRX,val,macro,1268.0,1264.0,1195.0,0.91474
+FINAL (04 G8 hybrid),test (Stepik),Goods,318.0,316.0,299.0,0.94322
+FINAL (04 G8 hybrid),test (Stepik),Transport,681.0,689.0,646.0,0.94307
+FINAL (04 G8 hybrid),test (Stepik),Realty,164.0,161.0,149.0,0.91692
+FINAL (04 G8 hybrid),test (Stepik),Services,54.0,52.0,44.0,0.83019
+FINAL (04 G8 hybrid),test (Stepik),macro,,,,0.90835
+G6 LR5,test (Stepik),Goods,323.0,316.0,301.0,0.9421
+G6 LR5,test (Stepik),Transport,681.0,689.0,643.0,0.93869
+G6 LR5,test (Stepik),Realty,164.0,161.0,149.0,0.91692
+G6 LR5,test (Stepik),Services,54.0,52.0,44.0,0.83019
+G6 LR5,test (Stepik),macro,,,,0.90697
+G8 stable,test (Stepik),Goods,318.0,316.0,299.0,0.94322
+G8 stable,test (Stepik),Transport,681.0,689.0,646.0,0.94307
+G8 stable,test (Stepik),Realty,165.0,161.0,148.0,0.90798
+G8 stable,test (Stepik),Services,54.0,52.0,44.0,0.83019
+G8 stable,test (Stepik),macro,,,,0.90611
